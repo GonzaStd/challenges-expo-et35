@@ -1,0 +1,70 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100vw;
+    background-color: lightgrey;
+    font-family: sans-serif;
+}
+
+nav {
+    display: flex;
+    justify-content: flex-end;
+    width: 60vw;
+    background-color: grey;
+}
+
+.session {
+    visibility: collapse;
+    margin: 2em;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 80vh;
+    width: 60vw;
+    background-color: grey;
+    color: white;
+
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input[type=text], input[type=password] {
+    border: rgba(0, 0, 0, 0.75) 2px solid;
+}
+
+.status {
+    margin-top: 0;
+    height: 1em;
+}
+
+.status.wrong {
+    color: red;
+}
+
+.status.ok {
+    color: lawngreen;
+}
+
+form > * {
+    width: fit-content;
+}
+
+form > h3 {
+    margin: 0;
+}
+
+.challenge {
+    visibility: collapse;
+}

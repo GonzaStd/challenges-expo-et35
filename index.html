@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav>
+    <p class="session" id="nameSession">hola</p>
+    <button class="session" onclick="close()">Cerrar Sesión</button>
+</nav>
+<section class="authentication">
+    <h1>Autenticación</h1>
+    <form id="auth">
+        <h3>Para empezar, autenticate en el juego</h3>
+        <p>Esto te permite ver tu clasificación al finalizar.</p>
+        <label for="nameInput">Nombre: </label><input type="text" name="name" id="nameInput">
+        <label for="password">Contraseña: </label><input type="password" name="password" id="password">
+        <input type="submit" value="Enviar">
+        <p class="status"></p>
+    </form>
+</section>
+    <section class="challenge">
+    <h2 class="challenge">Challenge</h2>
+    <p class="challenge">You have to do this and that and lorem ipsum</p>
+    </section>
+</body>
+<script src="main.js"></script>
+</html>
